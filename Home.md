@@ -11,6 +11,7 @@ Also I did want to have an editor which does support standard eclipse actions, f
 * `ALT + UP` shall move line 
 * `CTRL + ALT + UP` shall copy lines 
 * .. etc. 
+
 Also the toolbar in eclipse should not change hard.
 
 DTP seems to be no longer active and there is no simple / lightweight SQL editor on marketplace available.
