@@ -3,7 +3,9 @@ SQL Editor Wiki
 
 Why this editor?
 
-DBEaver is a very good database tool. But I prefered DB tooling outside eclipse. But for editor SQL files I still wanted to have a SQL editor which can highlight SQL etc. and have some features.
+DBeaver is a very good database tool. But I prefer DB tooling outside eclipse (e.g. standalone DBeaver). 
 
-But there is no simple / lightweight SQL editor on marketplace available.
-So decided to create this one.
+But for just edit SQL files I still wanted to have a simpleSQL editor which can highlight SQL etc. and have some features. Also I did not want to have editors doing not standard eclipse actions - e.g. `ALT + UP` shall move line `CTRL + ALT + UP` shall copy lines etc. And no special behaviours to normal text editors in eclipse. And I did not want to have an extreme changing main toolbar.
+
+DTP seems to be no longer active and there is no simple / lightweight SQL editor on marketplace available.
+So decided to create this one and make it available on marketplace.
