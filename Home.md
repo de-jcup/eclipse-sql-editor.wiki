@@ -1,9 +1,6 @@
-SQL Editor Wiki
-===============
+### Why this SQL editor?
 
-Why this editor?
-
-DBeaver is a very good database tool. But I prefer DB tooling outside eclipse (e.g. [standalone DBeaver](https://dbeaver.io)). 
+With DBeaver there exists a very good database tool on eclipse marketplace. But I prefer DB tooling outside eclipse (e.g. [standalone DBeaver](https://dbeaver.io)). 
 
 To simply edit and view some SQL files I still wanted to have a dedicated SQL editor which can highlight SQL etc. and has some features. 
 
