@@ -15,3 +15,8 @@ Also the toolbar in eclipse should not change hard.
 DTP seems to be no longer active and there is no simple / lightweight SQL editor on marketplace available.
 
 So decided to create this one and make it available on marketplace. You can find this plugin at https://marketplace.eclipse.org/content/sql-editor
+
+### Screenshots
+
+#### Syntax highlighting
+![screenshot-syntax-highlighting](https://user-images.githubusercontent.com/11644753/61709625-e9ea9f80-ad4f-11e9-922b-228063b2591c.png)
