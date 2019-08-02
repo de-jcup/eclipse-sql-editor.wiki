@@ -18,5 +18,5 @@ So decided to create this one and make it available on marketplace. You can find
 
 ### Screenshots
 
-#### Source formatter + Syntax highlighting
+#### Dark theme + Syntax highlighting
 ![screenshot-syntax-highlighting](https://user-images.githubusercontent.com/11644753/61709625-e9ea9f80-ad4f-11e9-922b-228063b2591c.png)
